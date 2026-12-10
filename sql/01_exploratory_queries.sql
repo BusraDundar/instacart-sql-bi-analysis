@@ -1,8 +1,8 @@
-/* ============================================================================
+/*
    Proje: Instacart Market Basket & Customer Retention Analysis
    Dosya: 01_exploratory_queries.sql
    Açıklama: 32.4M+ sipariş kaydı üzerinde iş soruları ve davranışsal T-SQL analizleri
-   ============================================================================ */
+   */
 
 USE instacart_db;
 GO
