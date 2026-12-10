@@ -1,4 +1,4 @@
-# Instacart Market Basket & Customer Retention Analysis (T-SQL & BI)
+# Instacart Market Basket & Customer Reorder Analysis (T-SQL & BI)
 
 End-to-end exploratory data analysis, relational modeling, and business intelligence dashboard built on **32.4M+ Instacart grocery order records**. The project transforms raw transactional logs into an optimized T-SQL analytical `VIEW` layer and an interactive executive dashboard.
 
@@ -9,9 +9,9 @@ End-to-end exploratory data analysis, relational modeling, and business intellig
 ---
 
 ## Business Objectives
-- **Assortment & Pareto Optimization:** Identify core revenue-driving departments and aisles across 32.43M product sales.
+- **Assortment & Pareto Optimization:** Identify highest-volume departments and aisles across 32.43M unit sales.
 - **Peak Demand & Logistics Planning:** Map order volume across days of the week and hours of the day to optimize delivery capacity.
-- **Customer Retention & Reorder Cycles:** Measure customer reorder propensity and inter-order intervals to time retention campaigns.
+- **Customer Reorder Behavior & Cycles:** Measure product reorder propensity and inter-order intervals to time replenishment campaigns.
 - **Cross-Selling Strategy:** Uncover high-frequency product pairs using market basket co-occurrence analysis.
 
 ---
